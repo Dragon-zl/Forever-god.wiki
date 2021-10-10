@@ -1,4 +1,3 @@
-[配置git与github](https://github.com/Dragon-zl/Forever-god/wiki/Linux%E5%90%8E%E5%8F%B0#%E9%85%8D%E7%BD%AEgit%E4%B8%8Egithub)
 ### 配置git与github
 1.查看git版本
 > git --version
