@@ -1,1 +1,1 @@
-[文件IO](https://github.com/Dragon-zl/Forever-god/wiki/%E6%96%87%E4%BB%B6)
+[配置git与github](https://github.com/Dragon-zl/Forever-god/wiki/git%E4%B8%8Egithub)
