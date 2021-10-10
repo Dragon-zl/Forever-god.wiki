@@ -1,1 +1,1 @@
-Welcome to the Forever-god wiki!
+Welcome to the The Lin wiki!
